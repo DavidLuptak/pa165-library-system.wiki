@@ -8,7 +8,7 @@ It's for sure to be on benefit to use templates provided by your IDE to fill in 
 
 1. Go to Settings -> Editor -> File and Code Templates
 2. Switch to the _Includes_ tab
-3. Create new or update existing File Header template with the following content
+3. Create a new or update an existing File Header template with the following content
 
     ```
     /**
@@ -18,7 +18,7 @@ It's for sure to be on benefit to use templates provided by your IDE to fill in 
     ```
 
 4. Switch to the _Files_ tab in case you have created the new template, otherwise you are done
-5. Update the **#parse** directive at least for these classes
+5. Update the **#parse** directive at least for these classes(?)
   * Class
   * Interface
   * Enum
@@ -26,7 +26,7 @@ It's for sure to be on benefit to use templates provided by your IDE to fill in 
   * package-info
 6. It would be worth to be consistent with the `${USER}` variable as well
   * Follow the pattern `Firstname Lastname`
-  * How to set it up shows e.g. this [answer](http://stackoverflow.com/questions/33138979/how-change-user-variable-in-intelij-idea-without-change-os-user-name/33140805)
+  * Do the change, e.g. based on this [answer](http://stackoverflow.com/questions/33138979/how-change-user-variable-in-intelij-idea-without-change-os-user-name/33140805)
 
 ## Netbeans
 
@@ -41,6 +41,6 @@ It's for sure to be on benefit to use templates provided by your IDE to fill in 
         */
 
 5. Loop for every(?) file in the Java folder
-6. Set up `${user}` variable if needed (to follow aforementioned pattern)
+6. Set up the `${user}` variable if needed (to follow aforementioned pattern)
   * Click Settings in _Template Manager_, it will open _User.properties_ in the editor
   * Do the change
