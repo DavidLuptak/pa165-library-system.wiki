@@ -19,4 +19,4 @@ Create an information system for a public library. The system should keep track 
 
 ### Class Diagram
 
-TBA
+![Class Diagram](https://github.com/DavidLuptak/pa165-library-system/blob/master/misc/class.png)
