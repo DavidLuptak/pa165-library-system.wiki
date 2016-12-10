@@ -44,3 +44,12 @@ It's for sure to be on benefit to use templates provided by your IDE to fill in 
 6. Set up the `${user}` variable if needed (to follow aforementioned pattern)
   * Click Settings in _Template Manager_, it will open _User.properties_ in the editor
   * Do the change
+
+# No newline at the end of file
+
+It's a good practice don't let the GitHub to complain about no newline at the end of file. Fortunately, this can be achieved automatically by your IDE.
+
+## IntelliJ IDEA
+
+1. Go to Settings -> Editor -> General -> Section _Other_
+2. Tick the checkbox `Ensure line feed at file end on Save`
